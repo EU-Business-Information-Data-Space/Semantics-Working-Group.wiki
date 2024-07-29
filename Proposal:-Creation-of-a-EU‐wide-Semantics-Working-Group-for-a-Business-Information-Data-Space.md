@@ -17,3 +17,5 @@ There are existing actors in the field of semantic interoperability that the Sem
 * Standardization bodies like ISO and CEN in the area of business related standardization (like EN 16931 for electronic invoices)
 
 The Semantics Working Group should be organized through an agreement between public and private organizations in the EU member states that can be considered stakeholders in business process related information sharing; the Dutch Company Passport initiative should be regarded as the reference model for the cooperation. Practically the Semantics Working Group should be established through a formal agreement between the Company Passport participating organizations and the public organizations involved in the Nordic Smart Government & Business program; the circle of organizations should be enlargened with at least the business registration authorities in the EU member states interested in participation in the ecosystem described above.
+
+The cooperation described above should at some point be established as an EDIC, which would promote it's status and ensure that the results of the work would have a more permanent status than that of 
